@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Corte 2 - Mi Lista</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <div class="logo-box">
+            <img src="imagenes/img.png" alt="Logo" class="img-logo">
+        </div>
+        
+        <h1 class="titulo-centrado">Lista de Contactos</h1>
+
+        <form id="formulario-contacto">
+            <input type="hidden" id="index-edicion" value="-1">
+            
+            <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+            <input type="text" id="apellido" placeholder="Escribe tu apellido" required>
+            <input type="text" id="telefono" placeholder="Escribe tu celular">
+            <input type="text" id="ciudad" placeholder="Escribe tu ciudad">
+            <input type="text" id="direccion" placeholder="Escribe tu dirección">
+            
+            <div class="genero-contenedor">
+                <label><input type="radio" name="genero" value="mujer"> Femenino</label>
+                <label><input type="radio" name="genero" value="hombre"> Masculino</label>
+            </div>
+
+            <button type="submit" id="btn-accion">AGREGAR</button>
+        </form>
+
+        <div id="lista-contactos"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
